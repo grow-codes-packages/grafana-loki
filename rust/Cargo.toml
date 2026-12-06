@@ -38,7 +38,7 @@ bytes = "1.6"
 futures = { version = "0.3.30", default-features = false, features = ["std", "async-await"] }
 httpdate = "1.0"
 rand = { version = "0.10", default-features = false, features = ["std", "thread_rng"] }
-reqwest = { version = "0.12.9", default-features = false, features = ["rustls-tls-native-roots", "json", "gzip"] }
+reqwest = { version = "0.13", default-features = false, features = ["rustls", "json", "gzip"] }
 serde = { version = "1.0.200", features = ["derive"] }
 serde_json = "1.0.120"
 sha2 = "0.11.1"
