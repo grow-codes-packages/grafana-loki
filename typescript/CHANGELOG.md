@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.2.1](https://github.com/grow-codes-packages/grafana-loki/compare/typescript-v0.2.0...typescript-v0.2.1) (2026-12-06)
+
+
+### Dependencies
+
+* **typescript:** Bump cross-spawn from 7.0.6 to 7.1.2 in /typescript ([#28](https://github.com/grow-codes-packages/grafana-loki/issues/28)) ([c8e5347](https://github.com/grow-codes-packages/grafana-loki/commit/c8e53478ede89ef408874b2d111fb1e2f1d17d07))
+* **typescript:** Bump the typescript group across 1 directory with 6 updates ([#26](https://github.com/grow-codes-packages/grafana-loki/issues/26)) ([00c7f58](https://github.com/grow-codes-packages/grafana-loki/commit/00c7f5812e617a785eaa8e6ffea98bb161873b4a))
+
 ## [0.2.0](https://github.com/grow-codes-packages/grafana-loki/compare/typescript-v0.1.1...typescript-v0.2.0) (2026-11-20)
 
 

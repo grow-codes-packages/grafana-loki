@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.1](https://github.com/grow-codes-packages/grafana-loki/compare/rust-v0.2.0...rust-v0.2.1) (2026-12-06)
+
+
+### Dependencies
+
+* **rust:** Bump the rust group across 1 directory with 2 updates ([#24](https://github.com/grow-codes-packages/grafana-loki/issues/24)) ([2ceef33](https://github.com/grow-codes-packages/grafana-loki/commit/2ceef336953ae56a84d0c623ade39da94164bd0b))
+
 ## [0.2.0](https://github.com/grow-codes-packages/grafana-loki/compare/rust-v0.1.2...rust-v0.2.0) (2026-11-20)
 
 

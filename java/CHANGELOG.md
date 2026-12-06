@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.1](https://github.com/grow-codes-packages/grafana-loki/compare/java-v0.2.0...java-v0.2.1) (2026-12-06)
+
+
+### Dependencies
+
+* **java:** Bump org.apache.maven:apache-maven from 3.10.1 to 3.10.2 in /java in the java group across 1 directory ([#27](https://github.com/grow-codes-packages/grafana-loki/issues/27)) ([83fce74](https://github.com/grow-codes-packages/grafana-loki/commit/83fce74733703deb6decaff50d27e0dccc50731d))
+
 ## [0.2.0](https://github.com/grow-codes-packages/grafana-loki/compare/java-v0.1.2...java-v0.2.0) (2026-11-20)
 
 
