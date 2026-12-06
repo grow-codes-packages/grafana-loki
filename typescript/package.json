@@ -1,6 +1,6 @@
 {
   "name": "@grow-codes/grafana-loki",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Grow Codes SDK for Grafana Loki (TypeScript)",
   "keywords": [
     "grafana-loki",
